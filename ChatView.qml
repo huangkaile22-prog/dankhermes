@@ -2,6 +2,7 @@ import QtQuick
 import QtQuick.Controls
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 Item {
     id: root
@@ -47,7 +48,7 @@ Item {
                         anchors.centerIn: parent
                         spacing: Theme.spacingM
 
-                        DankIcon {
+                        DIcon {
                             name: "smart_toy"
                             size: 48
                             color: Theme.primary
@@ -85,7 +86,7 @@ Item {
                         anchors.leftMargin: Theme.spacingM
                         spacing: Theme.spacingXS
 
-                        DankIcon {
+                        DIcon {
                             name: "smart_toy"
                             size: 14
                             color: Theme.primary
@@ -156,7 +157,7 @@ Item {
                         Row {
                             spacing: Theme.spacingXS
 
-                            DankIcon {
+                            DIcon {
                                 name: "error"
                                 size: Theme.iconSize - 4
                                 color: Theme.error

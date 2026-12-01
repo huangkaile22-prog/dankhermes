@@ -3,6 +3,7 @@ import Quickshell
 import qs.Common
 import qs.Services
 import qs.Widgets
+import qs.DCommon.Widgets
 
 Item {
     id: root
@@ -39,7 +40,7 @@ Item {
                 spacing: Theme.spacingXS
                 visible: role === "assistant"
 
-                DankIcon {
+                DIcon {
                     name: "smart_toy"
                     size: 14
                     color: Theme.primary
@@ -74,7 +75,7 @@ Item {
                     anchors.verticalCenter: parent.verticalCenter
                 }
 
-                DankActionButton {
+                DActionButton {
                     iconName: "content_copy"
                     iconSize: 14
                     iconColor: role === "user" ? Qt.rgba(Theme.primaryText.r, Theme.primaryText.g, Theme.primaryText.b, 0.7) : Theme.surfaceVariantText

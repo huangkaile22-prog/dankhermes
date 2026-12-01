@@ -2,6 +2,7 @@ import QtQuick
 import QtQuick.Controls
 import qs.Common
 import qs.Widgets
+import qs.DCommon.Widgets
 
 Item {
     id: root
@@ -22,7 +23,7 @@ Item {
             anchors.rightMargin: Theme.spacingS
             spacing: Theme.spacingS
 
-            DankTextField {
+            DTextField {
                 id: inputField
                 width: parent.width - sendBtn.width - Theme.spacingS
                 height: parent.height
@@ -45,7 +46,7 @@ Item {
                 anchors.verticalCenter: parent.verticalCenter
                 color: root.loading ? Theme.error : (inputField.text.trim() !== "" ? Theme.primary : Theme.surfaceContainerHighest)
 
-                DankIcon {
+                DIcon {
                     anchors.centerIn: parent
                     name: root.loading ? "stop" : "send"
                     size: 18

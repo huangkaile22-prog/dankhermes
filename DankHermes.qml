@@ -6,6 +6,7 @@ import qs.Common
 import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -99,7 +100,7 @@ PluginComponent {
                         anchors.verticalCenter: parent.verticalCenter
                         spacing: Theme.spacingS
 
-                        DankIcon {
+                        DIcon {
                             name: "smart_toy"
                             size: Theme.iconSize
                             color: Theme.primary
@@ -121,14 +122,14 @@ PluginComponent {
                         anchors.verticalCenter: parent.verticalCenter
                         spacing: Theme.spacingXS
 
-                        DankActionButton {
+                        DActionButton {
                             iconName: "delete_sweep"
                             iconSize: Theme.iconSize - 4
                             iconColor: Theme.surfaceText
                             onClicked: hermesService.clearHistory()
                         }
 
-                        DankActionButton {
+                        DActionButton {
                             iconName: "close"
                             iconSize: Theme.iconSize - 4
                             iconColor: Theme.surfaceText
